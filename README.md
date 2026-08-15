@@ -6,3 +6,4 @@ then  u map  the driver then u download maps from  link in group maps and other 
 if  setup bat dosent disable  real time protection u should do it 
 
 the  bat in driver it jsut maps the driver 
+u need to  get licence  key  from discord  to run it 
